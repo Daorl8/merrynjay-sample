@@ -151,13 +151,12 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .points li{ display:flex; gap:10px; align-items:center; color:var(--ink); }
 .points .heart, .points .heart svg{ width:22px; height:22px; }
 .mnote{ margin-top:20px; text-align:center; font-size:.9rem; color:var(--soft); }
-.perm-box{ margin-top:26px; }
 .two{ display:grid; gap:28px; }
 
 /* 수강 */
 .courses{ display:grid; gap:10px; }
 .courses li{ display:flex; gap:14px; align-items:baseline; padding:14px 18px; background:var(--mist); border-radius:var(--r); color:var(--ink); font-weight:600; }
-.courses li b{ flex:none; font-family:var(--serif); font-style:italic; font-weight:500; font-size:1.1rem; font-variant-numeric:lining-nums; color:var(--coral-d); }
+.courses li b{ flex:none; font-family:var(--serif); font-style:italic; font-weight:500; font-size:1.1rem; font-variant-numeric:lining-nums; color:#8E4C3E; }
 .cpics{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
 .cpics img{ width:100%; aspect-ratio:1; object-fit:cover; border-radius:var(--r); }
 .notice{ margin-top:16px; font-weight:700; color:var(--coral-d); }
@@ -202,6 +201,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 
 @media (min-width:700px){
   .courses{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .courses li:last-child:nth-child(odd){ grid-column:1 / -1; }
   .two{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
 }
 @media (min-width:900px){
@@ -319,6 +319,8 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <div class="pics reveal">
             <figure><img src="mj-w1.webp" alt="네츄럴볼륨 속눈썹 연장 시술 후 눈" width="800" height="800" loading="lazy" decoding="async" /><figcaption>네츄럴볼륨</figcaption></figure>
             <figure><img src="mj-w2.webp" alt="러시안볼륨 2D 속눈썹 연장 시술 후 눈" width="800" height="800" loading="lazy" decoding="async" /><figcaption>러시안볼륨 2D</figcaption></figure>
+            <figure><img src="mj-w3.webp" alt="얇은 모로 자연스럽게 연장한 눈매" width="800" height="800" loading="lazy" decoding="async" /><figcaption lang="en">Natural Volume</figcaption></figure>
+            <figure><img src="mj-w4.webp" alt="속눈썹 연장 시술 후 한쪽 눈" width="800" height="800" loading="lazy" decoding="async" /></figure>
           </div>
         </div>
       </div>
@@ -332,20 +334,16 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <h2 class="h2" id="perm-h" lang="en">Lash Perm</h2>
           <p class="ko">속눈썹펌</p>
         </div>
-        <div class="menu">
+        <div class="two">
           <div class="reveal">
             <p class="intro">뭉친결 표현, 자연스러운 결표현, <span class="nw">꺽임없는 펌</span></p>
             <ul class="points">
-              <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>촉촉하게 수분 가득 넣어드려요~!!</li>
+              <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>촉촉하게 수분 가득 <span class="nw">넣어드려요~!!</span></li>
               <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>속눈썹 앞머리, 뒷머리 모두 한올 한올 정성스럽게!</li>
               <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>단 한가닥도 뽑거나, 자르지 않아요!!</li>
             </ul>
-            <div class="mbox perm-box"><h3><span lang="en">Perm</span>속눈썹펌</h3><ul class="mlist"><li><span>속눈썹펌</span><b>40,000원</b></li><li><span>케라틴펌</span><b>50,000원</b></li></ul></div>
           </div>
-          <div class="pics reveal">
-            <figure><img src="mj-w3.webp" alt="얇은 모로 자연스럽게 연장한 눈매" width="800" height="800" loading="lazy" decoding="async" /></figure>
-            <figure><img src="mj-w4.webp" alt="속눈썹 시술 후 한쪽 눈" width="800" height="800" loading="lazy" decoding="async" /></figure>
-          </div>
+          <div class="mbox reveal"><h3><span lang="en">Perm</span>속눈썹펌</h3><ul class="mlist"><li><span>속눈썹펌</span><b>40,000원</b></li><li><span>케라틴펌</span><b>50,000원</b></li></ul></div>
         </div>
       </div>
     </div>
@@ -365,8 +363,8 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
             <li><span>눈썹</span><b>20,000원</b></li>
             <li><span>헤어라인</span><b>30,000원</b></li>
             <li><span>겨드랑이</span><b>10,000원</b></li>
-            <li><span>팔 · 팔1/2</span><b>60,000 · 30,000원</b></li>
-            <li><span>다리 · 다리1/2</span><b>70,000 · 40,000원</b></li>
+            <li><span>팔 · <span class="nw">팔1/2</span></span><b>60,000 · 30,000원</b></li>
+            <li><span>다리 · <span class="nw">다리1/2</span></span><b>70,000 · 40,000원</b></li>
           </ul></div>
           <div class="mbox reveal"><h3><span lang="en">Brazilian</span>브라질리언</h3><ul class="mlist">
             <li><span>올누드</span><b>100,000원</b></li>
@@ -440,7 +438,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
               <div class="row"><dt>찾기</dt><dd>도안센트럴시티 정류장에서 <span class="nw">도보5분!</span><small>작은내수변공원에서도 도보4분거리에 <span class="nw">위치해 있습니다.</span></small></dd></div>
               <div class="row"><dt>주차</dt><dd>매장 앞 주차도 <span class="nw">가능하세요~!!</span></dd></div>
               <div class="row"><dt>시간</dt><dd>월 - 금 <span class="nw">10:00 - 21:00</span><br />토 <span class="nw">10:00 - 17:00</span><small>정기휴무 (매주 일요일) · 예약제</small></dd></div>
-              <div class="row"><dt>문의</dt><dd><a href="tel:01055789799">010-5578-9799</a> · <a href="tel:050713219799">0507-1321-9799</a> · <a href="https://pf.kakao.com/_ATJbK/chat" target="_blank" rel="noopener">카카오톡</a></dd></div>
+              <div class="row"><dt>문의</dt><dd><a href="tel:01055789799">010-5578-9799</a> · <span class="nw"><a href="tel:050713219799">0507-1321-9799</a> ·</span> <a href="https://pf.kakao.com/_ATJbK/chat" target="_blank" rel="noopener">카카오톡</a></dd></div>
             </dl>
             <div class="btns"><a class="btn main" href="https://pf.kakao.com/_ATJbK/chat" target="_blank" rel="noopener">카톡 예약</a><a class="btn" href="https://m.place.naver.com/place/38349733/home" target="_blank" rel="noopener">네이버 플레이스</a><a class="btn" href="https://map.naver.com/p/entry/place/38349733" target="_blank" rel="noopener">네이버 지도</a></div>
           </div>
