@@ -50,6 +50,7 @@
   --peach:#FBE3DB;       /* 하트 · 옅은 칠 */
   --salmon:#D49C8D;      /* 사장님 이미지 다홍 · 장식(선 · 점 · 하트) */
   --coral:#BC7563;       /* 큰 영어 제목 · 흰 바탕 3.4:1(큰 글자 기준 3:1 이상) */
+  --coral-dd:#8E4C3E;    /* 옅은 회색 바탕 위 작은 이탤릭 숫자 5.8:1 */
   --coral-d:#A65E4E;     /* 작은 글자 · 버튼 · 흰 글자 4.9:1 */
   --ink:#3F3F3F;
   --body:#555555;
@@ -156,7 +157,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 /* 수강 */
 .courses{ display:grid; gap:10px; }
 .courses li{ display:flex; gap:14px; align-items:baseline; padding:14px 18px; background:var(--mist); border-radius:var(--r); color:var(--ink); font-weight:600; }
-.courses li b{ flex:none; font-family:var(--serif); font-style:italic; font-weight:500; font-size:1.1rem; font-variant-numeric:lining-nums; color:#8E4C3E; }
+.courses li b{ flex:none; font-family:var(--serif); font-style:italic; font-weight:500; font-size:1.1rem; font-variant-numeric:lining-nums; color:var(--coral-dd); }
 .cpics{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
 .cpics img{ width:100%; aspect-ratio:1; object-fit:cover; border-radius:var(--r); }
 .notice{ margin-top:16px; font-weight:700; color:var(--coral-d); }
@@ -338,7 +339,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <div class="reveal">
             <p class="intro">뭉친결 표현, 자연스러운 결표현, <span class="nw">꺽임없는 펌</span></p>
             <ul class="points">
-              <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>촉촉하게 수분 가득 <span class="nw">넣어드려요~!!</span></li>
+              <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><span>촉촉하게 수분 가득 <span class="nw">넣어드려요~!!</span></span></li>
               <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>속눈썹 앞머리, 뒷머리 모두 한올 한올 정성스럽게!</li>
               <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>단 한가닥도 뽑거나, 자르지 않아요!!</li>
             </ul>
@@ -398,7 +399,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
             <div class="btns ac-btns"><a class="btn main" href="https://pf.kakao.com/_ATJbK/chat" target="_blank" rel="noopener">카톡으로 수강 문의</a></div>
           </div>
           <div class="cpics reveal">
-            <img src="mj-c1.webp" alt="마네킹으로 속눈썹 연장을 연습하는 일반과정 수강 장면" width="800" height="800" loading="lazy" decoding="async" />
+            <img src="mj-c1-v02.webp" alt="마네킹으로 속눈썹 연장을 연습하는 일반과정 수강 장면" width="800" height="800" loading="lazy" decoding="async" />
             <img src="mj-c2.webp" alt="심화과정 수업에 쓰는 속눈썹 연습 패드" width="800" height="800" loading="lazy" decoding="async" />
           </div>
         </div>
@@ -417,7 +418,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <figure class="reveal"><img src="mj-owner.webp" alt="메리엔제이 대표원장 흑백 프로필 사진" width="720" height="720" loading="lazy" decoding="async" /></figure>
           <ul class="names reveal">
             <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>대표원장 윤주</li>
-            <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>민지원장 <small class="nw">@merry_n_jay.min</small></li>
+            <li><span class="heart"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><span>민지원장 <small class="nw">@merry_n_jay.min</small></span></li>
           </ul>
         </div>
       </div>
@@ -452,7 +453,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 <footer class="site-foot">
   <div class="wrap">
     <p class="fl"><b>Merry <i>&amp;</i> Jay</b></p>
-    <p>메리엔제이 · 대표원장 윤주<br />대전 유성구 봉명서로 17-12 <span class="nw">1층 ·</span> <a href="tel:01055789799">010-5578-9799</a></p>
+    <p>메리엔제이 · 대표원장 윤주<br />대전 유성구 봉명서로 17-12 <span class="nw">1층 ·</span> <a class="nw" href="tel:01055789799">010-5578-9799</a></p>
     <p class="links"><a href="https://pf.kakao.com/_ATJbK/chat" target="_blank" rel="noopener">카카오톡 예약</a><a href="https://m.place.naver.com/place/38349733/home" target="_blank" rel="noopener">네이버 플레이스</a><a href="https://blog.naver.com/merryjay77" target="_blank" rel="noopener">블로그</a><a href="https://www.instagram.com/merry_n_jay1" target="_blank" rel="noopener">인스타그램 <span class="nw">@merry_n_jay1</span></a></p>
     <p class="copy">© 메리엔제이 MERRY&amp;JAY</p>
   </div>
