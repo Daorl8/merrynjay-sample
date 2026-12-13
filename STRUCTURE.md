@@ -24,4 +24,4 @@
 헤더(sticky · Merry & Jay 이탤릭 · 카톡 예약) → 히어로(흰 카드) → #lash → #perm → #wax → #academy → #owner(섹션마다 흰 카드 · 가운데 영어 제목) → #visit(정보표 · 구글 지도 좌표 핀) → 푸터 → 모바일 하단 바(카톡 예약 · 네이버 플레이스 · 전화)
 
 ## 토큰
-mist #F4F2F0 · white · peach #FBE3DB · salmon #D49C8D(장식) · coral #BC7563(큰 제목) · coral-d #A65E4E(버튼 · 작은 글자) · ink #3F3F3F · body #555 · soft #6B6B6B · 모서리 2px(히어로 배지만 원형)
+mist #F4F2F0 · white · peach #FBE3DB · salmon #D49C8D(장식) · coral #BC7563(큰 제목) · coral-d #A65E4E(버튼 · 작은 글자) · ink #3F3F3F · body #555 · soft #6B6B6B · --monogram(「&」 + 마름모 SVG 무늬 · body · 히어로 배경) · 모서리 2px(히어로 배지만 원형)
